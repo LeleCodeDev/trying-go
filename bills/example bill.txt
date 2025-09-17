@@ -1,0 +1,4 @@
+Bill breakdown: 
+kue:                      ...$100 
+tip:                      ...$12.00 
+total:                    ...$112.00
